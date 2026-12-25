@@ -28,6 +28,8 @@ docs/                pictures of the README
 | [`src/components/FormularzKontaktu.tsx`](https://github.com/dawidolko/EzScout-Platform-NextJS/blob/main/src/components/FormularzKontaktu.tsx) | The enquiry form and its validation |
 | [`src/components/SiteHeader.tsx`](https://github.com/dawidolko/EzScout-Platform-NextJS/blob/main/src/components/SiteHeader.tsx), [`SiteFooter.tsx`](https://github.com/dawidolko/EzScout-Platform-NextJS/blob/main/src/components/SiteFooter.tsx) | Header and footer |
 
+![The EzScout hero: the headline over a match photograph with three numbered notes](https://raw.githubusercontent.com/dawidolko/EzScout-Platform-NextJS/main/docs/screenshots/hero.webp)
+
 ## How a page is made
 
 ```mermaid
